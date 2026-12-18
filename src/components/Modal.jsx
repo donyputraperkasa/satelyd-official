@@ -2,7 +2,6 @@ import { useEffect } from 'react'
 import {
   X,
   CheckCircle2,
-  MessageCircle,
   ExternalLink,
   User,
   MapPin,

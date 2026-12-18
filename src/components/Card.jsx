@@ -4,7 +4,6 @@ export function Card({
   title,
   href,
   onClick,
-  badge,
   isExternal,
   icon: IconComponent,
   isHighlight = false,

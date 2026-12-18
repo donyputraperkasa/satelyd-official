@@ -5,6 +5,11 @@ import { ShootingStars } from './components/ShootingStars'
 import { CardsLayout } from './components/CardsLayout'
 import { RatingTagline } from './components/RatingTagline'
 import './App.css'
+import {
+  ToastNotice,
+  FloatingContact,
+  GlobalLoading,
+} from './components/brand-kit'
 
 function App() {
   const [activeModalKey, setActiveModalKey] = useState(null)
@@ -19,6 +24,8 @@ function App() {
 
   return (
     <div className="page-container">
+      <GlobalLoading />
+      <ToastNotice />
       <ShootingStars />
 
       <main className="main-content">
@@ -40,6 +47,7 @@ function App() {
         activeKey={activeModalKey}
         onClose={handleCloseModal}
       />
+      <FloatingContact />
     </div>
   )
 }
