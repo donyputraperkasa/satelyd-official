@@ -27,7 +27,7 @@ export function FloatingContact() {
           type="button"
           className="floating-backdrop"
           onClick={() => setIsOpen(false)}
-          aria-label="Tutup menu donasi"
+          aria-label="Tutup panel donasi"
         />
       ) : null}
 
@@ -36,13 +36,13 @@ export function FloatingContact() {
           <section className="floating-help-card floating-donate-card">
             <div className="floating-donate-header">
               <div className="floating-donate-title-wrap">
-                <p className="floating-help-title">Donate BITCOIN to develop</p>
+                <p className="floating-help-title">Donate Bitcoin to Develop</p>
               </div>
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
                 className="floating-close-btn"
-                aria-label="Tutup menu donasi"
+                aria-label="Tutup panel donasi"
               >
                 <X size={17} aria-hidden="true" />
               </button>
@@ -75,7 +75,7 @@ export function FloatingContact() {
           type="button"
           onClick={() => setIsOpen((value) => !value)}
           className="floating-cat-btn"
-          aria-label={isOpen ? 'Tutup menu donasi' : 'Donate to develop'}
+          aria-label={isOpen ? 'Tutup panel donasi' : 'Donate to Develop'}
           title="Donate to develop"
         >
           <img

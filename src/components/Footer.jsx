@@ -4,7 +4,7 @@ import { medsos } from '../data'
 
 export function Footer() {
   return (
-    <footer className="footer-bar footer-centered-layout">
+    <footer className="footer-minimal">
       {/* Social Media Links Row */}
       <div className="footer-social-row" aria-label="Media Sosial & Kontak">
         {/* Instagram */}
